@@ -1,5 +1,7 @@
 # Installing LineageOS on a Lenovo Tab 4 10 (TB-X304L) in 2026
 
+> 📦 **This guide has moved** to [device-revival-guides](https://github.com/konsnos/device-revival-guides/tree/main/lenovo-tab4-10-lineageos). This repo is archived and no longer updated.
+
 > 🤖 This guide was written with Claude Opus 5.5, based on a real install session.
 
 A step-by-step log of replacing the stock Android 8.1 on a **Lenovo Tab 4 10 (TB-X304L, LTE)** with **LineageOS 17.1 (Android 10)**. Every step was done from a Windows 11 PC with `adb` and `fastboot`. The guide also covers the problems I hit and how each one was fixed.
